@@ -75,9 +75,10 @@ const ProjectDetailPage = () => {
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8, delay: 0.3, ease: [0.16, 1, 0.3, 1] }}
+            className="flex flex-col items-center lg:items-start"
           >
             {/* Project Name */}
-            <h1 className="text-5xl lg:text-6xl font-thin text-gray-800">
+            <h1 className="text-5xl lg:text-6xl font-thin text-gray-800 text-center lg:text-left" style={{ marginTop: '120px' }}>
               {project.title}
             </h1>
 

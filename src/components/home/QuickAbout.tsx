@@ -100,7 +100,7 @@ const QuickAbout: React.FC = () => {
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: false, amount: 0.3 }}
               transition={{ duration: 0.8, delay: 0.5 }}
-              className="w-full lg:flex-1 px-12 lg:px-16 pt-20 lg:pt-28 pb-16 lg:pb-24 flex items-center justify-start"
+              className="w-full lg:flex-1 px-12 lg:px-16 pt-20 lg:pt-28 pb-16 lg:pb-24 flex items-center justify-center lg:justify-start"
             >
               <motion.div
                 animate={{
@@ -111,7 +111,7 @@ const QuickAbout: React.FC = () => {
                   repeat: Infinity,
                   ease: [0.45, 0.05, 0.55, 0.95]
                 }}
-                className="text-lg lg:text-xl text-gray-700 leading-relaxed max-w-xl"
+                className="text-lg lg:text-xl text-gray-700 leading-relaxed max-w-xl text-center lg:text-left"
               >
                 <p className="dropcap-paragraph" style={{ marginBottom: '3rem' }}>
                   <span className="dropcap">I</span>am Andreas, an iOS developer who codes with purpose. I build apps that improve people&apos;s lives. From AI-powered music recommendations to health education platforms for underserved communities. I focus on technology with real impact.

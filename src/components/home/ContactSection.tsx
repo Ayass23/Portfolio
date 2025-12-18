@@ -31,7 +31,7 @@ const ContactSection: React.FC = () => {
   }, [isInView]);
 
   return (
-    <section className="min-h-screen flex flex-col justify-center bg-[#f3f3f3] py-20">
+    <section id="contact" className="bg-[#f3f3f3] lg:min-h-screen lg:flex lg:flex-col lg:justify-center lg:py-20" style={{ paddingTop: '80px', paddingBottom: '150px' }}>
       <div className="container max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
         {/* Title "LET'S CONNECT" - Typewriter Effect */}

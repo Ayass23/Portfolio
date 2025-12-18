@@ -57,7 +57,7 @@ const FeaturedProjects: React.FC = () => {
 
         {/* Carousel Container - Swipeable */}
         <div
-          className="overflow-x-auto scrollbar-hide cursor-grab active:cursor-grabbing"
+          className="overflow-x-auto overflow-y-hidden scrollbar-hide cursor-grab active:cursor-grabbing"
           style={{
             scrollbarWidth: 'none',
             msOverflowStyle: 'none',

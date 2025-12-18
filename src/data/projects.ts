@@ -2,10 +2,37 @@ import { Project } from '@/types/project';
 
 export const projects: Project[] = [
   {
+    id: 'rahayu',
+    title: 'Rahayu',
+    tagline: 'Nutrition & Health Management for ITP Patients',
+    description: 'An iOS health app designed specifically for ITP (Idiopathic Thrombocytopenic Purpura) patients featuring personalized meal planning, nutrition tracking, and symptom monitoring. Built with SwiftUI and MVVM architecture, the app includes Firebase integration for authentication (Email/Google/Apple Sign-In), Firestore for user data & recipes, and Storage for media. Features a comprehensive data visualization dashboard using Swift Charts for real-time calorie and nutrient tracking with progress indicators.',
+    role: 'iOS Developer',
+    timeline: 'Published on App Store',
+    category: 'ios',
+    featured: true,
+    status: 'published',
+    statusLabel: 'App Store Published',
+    thumbnail: '/images/projects/rahayu-1.png',
+    images: ['/images/projects/rahayu-1.png', '/images/projects/rahayu-2.png', '/images/projects/rahayu-3.png', '/images/projects/rahayu-4.png'],
+    keyFeatures: [
+      'Personalized meal planning for ITP patients',
+      'Nutrition and calorie tracking',
+      'Symptom monitoring dashboard',
+      'Real-time data visualization with Swift Charts',
+      'Multi-platform authentication (Email/Google/Apple)',
+      'Recipe management with Firestore'
+    ],
+    techStack: ['SwiftUI', 'Firebase Authentication', 'Firestore'],
+    impact: 'Empowering ITP patients to manage their nutrition and health effectively through personalized meal planning and real-time health tracking.',
+    links: {
+      appStore: 'https://apps.apple.com/id/app/rahayu/id6756277040'
+    }
+  },
+  {
     id: 'paddy',
     title: 'Paddy',
     tagline: 'Menstrual Health Education for Teenage Girls',
-    description: 'A menstrual health education app designed for teenage girls, particularly targeting those from rural areas who lack access to proper information about menstruation and hygiene. The app provides age-appropriate educational content tailored to adolescent understanding. Currently competing in UNICEF\'s 8th Global Competition on Design for Future Education 2025.',
+    description: 'A menstrual health education app designed for teenage girls, particularly targeting those from rural areas who lack access to proper information about menstruation and hygiene. The app provides age-appropriate educational content tailored to adolescent understanding. Finalist in UNICEF\'s 8th Global Competition on Design for Future Education 2025.',
     role: 'iOS Developer',
     timeline: 'UNICEF Global Competition 2025',
     category: 'ios',
@@ -24,7 +51,7 @@ export const projects: Project[] = [
     techStack: ['SwiftUI', 'HealthKit'],
     impact: 'Addressing education gap for teenage girls in rural areas with limited access to menstrual health information. Designed with cultural sensitivity and accessibility as core principles.',
     links: {
-      github: 'https://github.com/Ayass23/CH4-Paddy'
+      appStore: 'https://apps.apple.com/id/app/paddy-period-pads-tracker/id6751577438'
     }
   },
   {

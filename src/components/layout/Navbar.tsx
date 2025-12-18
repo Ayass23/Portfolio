@@ -68,13 +68,10 @@ const Navbar: React.FC = () => {
           : 'bg-transparent'
       )}
     >
-      <div className="max-w-[1400px] mx-auto px-6 lg:px-12">
+      <div style={{ width: '100%', paddingLeft: '80px', paddingRight: '80px' }}>
         <div className="flex items-center justify-between h-16 lg:h-20">
-          {/* Empty space for left margin */}
-          <div className="w-8 lg:w-12"></div>
-
           {/* Left side: Logo + Navigation */}
-          <div className="flex items-center gap-12 flex-1">
+          <div className="flex items-center gap-12">
             {/* Logo */}
             <Link
               href="/"
@@ -200,85 +197,95 @@ const Navbar: React.FC = () => {
               animate={{ opacity: 1 }}
               exit={{ opacity: 0 }}
               transition={{ duration: 0.2 }}
-              className="fixed inset-0 bg-black/50 lg:hidden"
-              style={{ top: scrolled ? '64px' : '65px' }}
+              className="fixed inset-0 bg-black/30 lg:hidden"
+              style={{ top: '64px' }}
               onClick={() => setIsOpen(false)}
             />
 
             {/* Menu */}
             <motion.div
-              initial={{ x: '100%' }}
-              animate={{ x: 0 }}
-              exit={{ x: '100%' }}
-              transition={{ type: 'tween', duration: 0.3 }}
-              className="fixed right-0 top-16 bottom-0 w-64 bg-[#f3f3f3] shadow-2xl lg:hidden overflow-y-auto"
+              initial={{ opacity: 0, y: -20 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -20 }}
+              transition={{ type: 'tween', duration: 0.2 }}
+              className="absolute left-0 right-0 top-16 bg-[#f3f3f3] shadow-lg lg:hidden border-t border-gray-200"
             >
-              <div className="flex flex-col p-6 gap-2">
+              <div className="flex flex-col py-4 gap-2">
                 <button
                   onClick={() => {
                     scrollToSection('home');
                     setIsOpen(false);
                   }}
-                  className={cn(
-                    'px-4 py-3 rounded-lg text-base font-medium transition-colors text-left',
-                    activeSection === 'home'
-                      ? 'bg-[#222222] text-white'
-                      : 'text-[#7b7b7b] hover:bg-[#f8f8f8] hover:text-[#222222]'
-                  )}
+                  className="relative text-center py-4"
                 >
-                  Home
+                  <span className={cn(
+                    'text-lg font-medium transition-colors',
+                    activeSection === 'home'
+                      ? 'text-[#222222]'
+                      : 'text-[#7b7b7b] hover:text-[#222222]'
+                  )}>
+                    Home
+                  </span>
+                  {activeSection === 'home' && (
+                    <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-[#222222]" />
+                  )}
                 </button>
                 <button
                   onClick={() => {
                     scrollToSection('about');
                     setIsOpen(false);
                   }}
-                  className={cn(
-                    'px-4 py-3 rounded-lg text-base font-medium transition-colors text-left',
-                    activeSection === 'about'
-                      ? 'bg-[#222222] text-white'
-                      : 'text-[#7b7b7b] hover:bg-[#f8f8f8] hover:text-[#222222]'
-                  )}
+                  className="relative text-center py-4"
                 >
-                  About
+                  <span className={cn(
+                    'text-lg font-medium transition-colors',
+                    activeSection === 'about'
+                      ? 'text-[#222222]'
+                      : 'text-[#7b7b7b] hover:text-[#222222]'
+                  )}>
+                    About
+                  </span>
+                  {activeSection === 'about' && (
+                    <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-[#222222]" />
+                  )}
                 </button>
                 <button
                   onClick={() => {
                     scrollToSection('projects');
                     setIsOpen(false);
                   }}
-                  className={cn(
-                    'px-4 py-3 rounded-lg text-base font-medium transition-colors text-left',
-                    activeSection === 'projects'
-                      ? 'bg-[#222222] text-white'
-                      : 'text-[#7b7b7b] hover:bg-[#f8f8f8] hover:text-[#222222]'
-                  )}
+                  className="relative text-center py-4"
                 >
-                  Projects
+                  <span className={cn(
+                    'text-lg font-medium transition-colors',
+                    activeSection === 'projects'
+                      ? 'text-[#222222]'
+                      : 'text-[#7b7b7b] hover:text-[#222222]'
+                  )}>
+                    Projects
+                  </span>
+                  {activeSection === 'projects' && (
+                    <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-[#222222]" />
+                  )}
                 </button>
                 <button
                   onClick={() => {
                     scrollToSection('contact');
                     setIsOpen(false);
                   }}
-                  className="px-4 py-3 rounded-lg text-base font-medium text-[#222222] hover:bg-[#f8f8f8] transition-colors mt-2 text-left flex items-center justify-between group"
+                  className="relative text-center py-4"
                 >
-                  <span className="border-b border-[#222222]">Contact Me</span>
-                  <svg
-                    width="16"
-                    height="16"
-                    viewBox="0 0 20 20"
-                    fill="none"
-                    className="transform group-hover:translate-x-1 transition-transform"
-                  >
-                    <path
-                      d="M4.167 10h11.666m0 0L10 4.167M15.833 10 10 15.833"
-                      stroke="currentColor"
-                      strokeWidth="2"
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                    />
-                  </svg>
+                  <span className={cn(
+                    'text-lg font-medium transition-colors',
+                    activeSection === 'contact'
+                      ? 'text-[#222222]'
+                      : 'text-[#7b7b7b] hover:text-[#222222]'
+                  )}>
+                    Contact Me
+                  </span>
+                  {activeSection === 'contact' && (
+                    <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-6 h-0.5 bg-[#222222]" />
+                  )}
                 </button>
               </div>
             </motion.div>

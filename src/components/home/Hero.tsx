@@ -15,7 +15,7 @@ const Hero: React.FC = () => {
 
   return (
     <section
-      className="relative min-h-screen flex items-start justify-center bg-[#f3f3f3] overflow-hidden"
+      className="relative min-h-screen flex items-center lg:items-start justify-center bg-[#f3f3f3] overflow-hidden"
       style={{ paddingTop: '200px' }}
     >
       {/* Background Image with Cursor Reveal + Parallax - Full hero section coverage */}
@@ -62,7 +62,7 @@ const Hero: React.FC = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: false, amount: 0.5 }}
-        className="relative z-10 px-4"
+        className="relative z-10 px-4 translate-y-[30%] lg:translate-y-0"
       >
         <div className="flex flex-col lg:flex-row items-center justify-center gap-8 lg:gap-100 max-w-7xl">
 
@@ -70,7 +70,7 @@ const Hero: React.FC = () => {
           <div className="flex flex-col items-center lg:items-start text-center lg:text-left pointer-events-none select-none">
 
             {/* Hello - Typewriter effect */}
-            <h1 className="text-8xl lg:text-[10rem] lg:leading-none font-thin mb-4 text-gray-800 typewriter-text">
+            <h1 className="text-8xl lg:text-[10rem] lg:leading-none font-thin mb-4 text-white lg:text-gray-800 typewriter-text">
               Hello
             </h1>
 
@@ -86,11 +86,11 @@ const Hero: React.FC = () => {
               }}
               className="flex flex-col items-center lg:items-start"
             >
-              <h2 className="text-xl lg:text-2xl mb-4 text-gray-800">
+              <h2 className="text-xl lg:text-2xl mb-4 text-white lg:text-gray-800">
                 My Name is Andreas Margono
               </h2>
 
-              <p className="text-xl lg:text-2xl text-gray-800">
+              <p className="text-xl lg:text-2xl text-white lg:text-gray-800">
                 iOS Developer & Full Stack Engineer
               </p>
             </motion.div>
@@ -116,11 +116,11 @@ const Hero: React.FC = () => {
                 ease: "easeInOut"
               }
             }}
-            className="text-base lg:text-lg text-gray-700 max-w-md text-bottom lg:text-left lg:translate-x-20 will-change-transform pointer-events-none select-none"
+            className="text-base lg:text-lg text-white lg:text-gray-700 max-w-md text-center lg:text-left lg:translate-x-20 will-change-transform pointer-events-none select-none"
             style={{ perspective: '1000px' }}
           >
             <p className="dropcap-paragraph">
-              <span className="dropcap">I</span>am driven by the challenge of creating
+              <span className="dropcap-light">I</span>am driven by the challenge of creating
 technology that genuinely improves lives.
 From everyday tools that simplify tasks, to
 platforms addressing critical social issues.

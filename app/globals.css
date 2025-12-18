@@ -269,7 +269,13 @@ body {
 .dropcap-paragraph {
   position: relative;
   line-height: 1.8;
-  text-align: left;
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .dropcap-paragraph {
+    text-align: left;
+  }
 }
 
 .dropcap {
@@ -288,10 +294,38 @@ body {
   background-clip: text;
 }
 
+.dropcap-light {
+  float: left;
+  font-size: 5em;
+  line-height: 0.75;
+  margin-right: 0.12em;
+  margin-top: 0.05em;
+  font-weight: 700;
+  color: white;
+  font-family: 'Playfair Display', Georgia, serif;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+  background: none;
+  -webkit-background-clip: unset;
+  -webkit-text-fill-color: white;
+  background-clip: unset;
+}
+
 @media (min-width: 1024px) {
   .dropcap {
     font-size: 6em;
     line-height: 0.7;
     margin-right: 0.15em;
+  }
+
+  .dropcap-light {
+    font-size: 6em;
+    line-height: 0.7;
+    margin-right: 0.15em;
+    color: #1a1a1a;
+    text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.15);
+    background: linear-gradient(135deg, #2c2c2c 0%, #1a1a1a 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
   }
 }
