@@ -2,6 +2,61 @@ import { Project } from '@/types/project';
 
 export const projects: Project[] = [
   {
+    id: 'tripledger',
+    title: 'TripLedger',
+    tagline: 'Group Trip Expense & Bill-Splitting App',
+    description: 'An iOS expense-management app for group trips, featuring bill splitting, debt/settlement tracking, and friend & trip management. Built with SwiftUI and MVVM architecture, integrating Firebase for Email/Password authentication, Firestore for trips, expenses, users & settlements, and Storage for receipt images & profile media, with offline-state handling via network monitoring. Includes an AI-assisted receipt-scanning pipeline combining Vision framework OCR (with perspective correction and image preprocessing) and OpenAI GPT-based parsing to auto-extract itemized receipt data into structured, splittable bill items, plus PDFKit-based trip financial report generation.',
+    role: 'iOS Developer',
+    timeline: 'In Development',
+    category: 'ios',
+    featured: true,
+    status: 'development',
+    statusLabel: 'In Development',
+    thumbnail: '/images/projects/tripledger-1.png',
+    images: ['/images/projects/tripledger-1.png'],
+    keyFeatures: [
+      'Bill splitting with debt & settlement tracking',
+      'Friend and trip management',
+      'Firebase Authentication, Firestore & Storage integration',
+      'Offline-state handling via network monitoring',
+      'AI-assisted receipt scanning with Vision OCR + perspective correction',
+      'OpenAI GPT-based parsing into structured, splittable bill items',
+      'PDFKit-based trip financial report generation'
+    ],
+    techStack: ['SwiftUI', 'MVVM', 'Firebase', 'Firestore', 'Vision Framework', 'OpenAI API', 'PDFKit'],
+    challenges: 'Combining Vision framework OCR with OpenAI GPT-based parsing to reliably turn messy, real-world receipt photos into structured, splittable bill items, while keeping the app usable offline via network monitoring.',
+    links: {
+      github: 'https://github.com/Ayass23/TripLedger-Ios'
+    }
+  },
+  {
+    id: 'bahasaku',
+    title: 'Bahasaku',
+    tagline: 'Indonesian Sign Language Learning App (UI/UX Design)',
+    description: 'End-to-end UI/UX design for Bahasaku, a mobile learning app for Indonesian Sign Language, designed in Figma as part of an equal-responsibility 2-person design team. Includes an Interactive Sign Language Learning module with tiered learning materials, demonstration videos, movement animations, hands-on practice, and a quiz for each topic, an AI Pronunciation Training flow (voice recording, speech recognition, pronunciation scoring, and feedback with repeat practice), and a Personalized Learning Progress system with progress tracker, daily streak, achievement badges, learning statistics, and personalized recommendations.',
+    role: 'UI/UX Designer',
+    timeline: 'Design Project - 2-person team',
+    category: 'ios',
+    featured: true,
+    status: 'completed',
+    statusLabel: 'Design Complete',
+    thumbnail: '/images/projects/bahasaku-1.png',
+    images: ['/images/projects/bahasaku-1.png'],
+    keyFeatures: [
+      'Interactive Sign Language Learning module with tiered materials',
+      'Demonstration videos and movement animations',
+      'Hands-on practice and quizzes per topic',
+      'AI Pronunciation Training flow with speech recognition & scoring',
+      'Personalized Learning Progress system with streaks & badges',
+      'Learning statistics and personalized recommendations'
+    ],
+    techStack: ['Figma'],
+    impact: 'Designed to make Indonesian Sign Language learning more accessible and engaging through tiered content, AI-assisted pronunciation feedback, and motivation systems like streaks and achievement badges.',
+    links: {
+      demo: 'https://www.figma.com/proto/qfrJ22SezZQ5iAxSbhmWEK/Bahasaku---Learn-Sign-Language-App?node-id=340-3163&viewport=211%2C10%2C0.22&t=FNVMKbCIhtP1o9OB-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=340%3A3001&show-proto-sidebar=1&page-id=340%3A2365'
+    }
+  },
+  {
     id: 'rahayu',
     title: 'Rahayu',
     tagline: 'Nutrition & Health Management for ITP Patients',
